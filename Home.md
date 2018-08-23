@@ -1,1 +1,2 @@
-Welcome to the itunes-search wiki!
+This application is built on Node.js. It searches the iTunes Store using iTunes API by track name, artist name, or collection name.
+
